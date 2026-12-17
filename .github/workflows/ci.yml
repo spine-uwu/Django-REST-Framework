@@ -34,7 +34,7 @@ jobs:
 
             - name: Install Dependencies
               run:
-                uv synced --locked
+                uv sync --locked
 
 
             - name: Check Django config
