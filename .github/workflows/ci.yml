@@ -30,7 +30,7 @@ jobs:
                 python-version: ${{ matrix.python-version }}
 
             - name: Install UV
-              run: 
+              uses: 
                 astral-sh/setup-uv@v6
 
             - name: Install Dependencies
