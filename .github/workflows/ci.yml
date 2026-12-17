@@ -31,8 +31,13 @@ jobs:
 
             - name: Install UV
               run: 
+                astral-sh/setup-uv@v6
+
+            - name: Install Dependencies
+              run:
                 uv synced --locked
-                
+
+
             - name: Check Django config
               run: uv run python manage.py check
 
