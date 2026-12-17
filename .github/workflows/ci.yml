@@ -44,6 +44,6 @@ jobs:
               run: uv run python manage.py migrate
 
             - name: Run tests
-              run: uv run python manage.py tests
+              run: uv run python manage.py test
 
 
